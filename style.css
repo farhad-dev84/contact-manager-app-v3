@@ -1,0 +1,17 @@
+body {
+  font-family : Vazir , Tahoma , sans-serif ;
+  direction : rtl ;
+}
+
+.list-group-item {
+  cursor : pointer ;
+  user-select : none ;
+}
+
+.list-group-item .btn {
+  min-width : 80px ;
+}
+
+.list-group-item .btn + .btn {
+  margin-right : 0.5rem ;
+}
